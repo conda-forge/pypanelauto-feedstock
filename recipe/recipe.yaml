@@ -1,6 +1,6 @@
 context:
   name: pypanelauto
-  version: "1.1.0"
+  version: "1.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d6b8100f19aee56681210cdd09bdae4e9955f58c04522902382795a321ad4f01
+  sha256: f71d8fce51405f55dd8d3463029ddcae06367ba771c632a7c26c6324360ba12b
 
 build:
   number: 0
